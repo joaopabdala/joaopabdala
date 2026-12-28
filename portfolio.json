@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-28",
+  "identity": {
+    "full_name": "João Paulo Abdala Bohaczk",
+    "role": "Full Stack Developer",
+    "headline": "Full Stack Developer — PHP/Laravel, Ruby on Rails & Rust",
+    "location": {
+      "city": "Guarapuava",
+      "state": "Paraná",
+      "country": "Brazil",
+      "country_code": "BR"
+    },
+    "links": {
+      "portfolio": "https://joaopabdala.dev/",
+      "resume_en": "https://joaopabdala.dev/resume-en.pdf",
+      "resume_pt": "https://joaopabdala.dev/resume-pt.pdf",
+      "github": "https://github.com/joaopabdala",
+      "linkedin": "https://www.linkedin.com/in/joaopabdala/",
+      "substack": "https://joaopabdala.substack.com",
+      "email": "okiabdala@gmail.com"
+    },
+    "languages": [
+      { "language": "Portuguese", "level": "native" },
+      { "language": "English", "level": "fluent" },
+      { "language": "French", "level": "beginner" },
+      { "language": "Japanese", "level": "beginner" }
+    ],
+    "education": [
+      {
+        "degree": "Associate Degree in Internet Systems Technology",
+        "institution": "UTFPR (Federal University of Technology, Paraná)",
+        "period": "2023–2025"
+      }
+    ],
+    "certifications": [
+      {
+        "name": "AWS Certified Cloud Practitioner",
+        "issuer": "Amazon Web Services"
+      }
+    ]
+  },
+  "availability": {
+    "open_to_work": true,
+    "work_mode": "remote",
+    "regions": ["Brazil", "International"],
+    "target_roles": ["Back-end Developer", "Full Stack Developer"],
+    "primary_stacks": ["PHP / Laravel", "Ruby on Rails"]
+  },
+  "summary": "Full Stack Developer who builds and maintains web applications end to end, from database design and APIs to deployments and observability. Working professionally with PHP/Laravel since 2024, with active experience in Ruby on Rails (Themys) and Rust (Cinemarchives, story-render, tiko).",
+  "skills": {
+    "languages": ["PHP", "Ruby", "JavaScript", "Python", "Rust", "HTML", "CSS", "SQL"],
+    "frameworks": [
+      "Laravel",
+      "Livewire",
+      "Blade",
+      "Ruby on Rails",
+      "Hotwire",
+      "ViewComponent",
+      "Laravel for Rust",
+      "MiniJinja",
+      "Alpine.js",
+      "Tailwind CSS"
+    ],
+    "databases": ["MySQL", "PostgreSQL", "SQLite (FTS5)", "Redis"],
+    "infrastructure_and_tools": [
+      "Git",
+      "Docker",
+      "Linux",
+      "GitHub Actions",
+      "Cloudflare",
+      "AWS",
+      "S3 / R2 / Garage",
+      "Sentry",
+      "New Relic",
+      "Tailscale"
+    ]
+  },
+  "experience": [
+    {
+      "company": "Hotel pra Hoje",
+      "role": "Backend / Full Stack Developer (Freelance)",
+      "period": "2026-11 to present",
+      "employment_type": "freelance",
+      "url": "https://hotelprahoje.com.br",
+      "summary": "Working on the new guest-facing booking site, backend API, and production infrastructure.",
+      "tech": ["PHP", "Laravel", "Livewire", "MySQL", "Laravel Horizon"]
+    },
+    {
+      "company": "Themys",
+      "role": "Developer (4-person team collaboration, unpaid)",
+      "period": "2026-07 to present",
+      "employment_type": "unpaid_team_project",
+      "url": "https://themysrpg.com",
+      "summary": "Tabletop RPG campaign manager built with three other developers: character creation, campaign and session management, real-time updates.",
+      "tech": ["Ruby on Rails", "Hotwire", "ViewComponent", "Tailwind CSS"]
+    },
+    {
+      "company": "Palinha",
+      "role": "Full Stack Developer",
+      "period": "2025-10 to 2026-06 (also freelance in 2025-01)",
+      "employment_type": "full_time_then_ended",
+      "url": "https://palinha.com.br",
+      "summary": "Marketplace for booking musicians for private events and bars. Built real-time venue/musician ratings, live tipping, and Google Calendar integration.",
+      "tech": ["PHP", "Laravel", "Blade"]
+    },
+    {
+      "company": "Hotel pra Hoje",
+      "role": "Full Stack Developer",
+      "period": "2024-03 to 2025-09",
+      "employment_type": "full_time",
+      "url": "https://hotelprahoje.com.br",
+      "summary": "Hotel booking platform: search, booking, payment (Asaas, Pagar.me), OAuth, multichannel notifications, geolocation, observability, and CI/CD.",
+      "tech": ["PHP", "Laravel", "Livewire", "MySQL", "GitHub Actions"]
+    }
+  ],
+  "projects": [
+    {
+      "name": "BookHall",
+      "url": "https://bookhall.app",
+      "period": "2026-08 to present",
+      "scope": "solo, ongoing",
+      "summary": "Digital reproduction of a personal bookshelf with offline PWA support, 3D shelf visualization, search, reading progress tracking, and a companion Rust HTTP service (story-render) over Tailscale for generating story cards without a headless browser.",
+      "tech": ["Laravel", "PostgreSQL", "Docker", "PWA", "Rust", "Sentry", "Tailscale"]
+    },
+    {
+      "name": "Cinemarchives",
+      "url": "https://cinemarchives.com.br",
+      "period": "2026-01 to present (launched 2026-05; ported to Laravel for Rust in 2026-12)",
+      "scope": "solo, live",
+      "summary": "Searchable digital archive of historically important cinema magazines with full-text search across thousands of transcribed pages alongside the original scans. Ported from Rails to Laravel for Rust with MiniJinja, Alpine.js, and configurable S3 scan storage (R2 and Garage).",
+      "highlights": [
+        "~108K pageviews, ~34K unique visitors, and ~650K requests in launch month on a 1 vCPU / 1 GB VM behind Cloudflare.",
+        "OCR transcription pipeline currently powered by ChandraOCR."
+      ],
+      "tech": ["Rust", "Laravel for Rust", "MiniJinja", "Alpine.js", "SQLite", "S3 / R2 / Garage", "Cloudflare", "ChandraOCR"]
+    }
+  ],
+  "open_source": [
+    {
+      "name": "english-tutor",
+      "url": "https://github.com/joaopabdala/english-tutor",
+      "stars": 5,
+      "summary": "Ambient English tutor plugin for Claude Code, built for Portuguese speakers."
+    },
+    {
+      "name": "tiko",
+      "url": "https://github.com/joaopabdala/tiko",
+      "stars": 1,
+      "language": "Rust",
+      "summary": "Small Rust CLI tool to download TikTok videos in HD without the watermark."
+    }
+  ],
+  "writing": [
+    {
+      "title": "Cinemarchives: idea, architecture, deploy",
+      "url": "https://joaopabdala.substack.com/p/cinemarchives-ideia-arquitetura-deploy",
+      "date": "2026-05",
+      "language": "pt-BR",
+      "summary": "Why the archive runs on SQLite, how the OCR pipeline works, and how it was originally deployed with Kamal behind Cloudflare (before the port to Laravel for Rust)."
+    },
+    {
+      "title": "Cinemarchives",
+      "url": "https://joaopabdala.substack.com/p/cinemarchives",
+      "date": "2026-05",
+      "language": "pt-BR",
+      "summary": "What the archive is, which magazines it holds, and how to search them."
+    }
+  ]
+}
